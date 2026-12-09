@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/leromarinvit/PixeneOS/releases/download/2026120600/cheetah-2026120600-rootless-7efcb7f.zip",
-    "location_csig": "https://github.com/leromarinvit/PixeneOS/releases/download/2026120600/cheetah-2026120600-rootless-7efcb7f.zip.csig"
+    "location_ota": "https://github.com/leromarinvit/PixeneOS/releases/download/2026120600/cheetah-2026120600-rootless-92bd95f.zip",
+    "location_csig": "https://github.com/leromarinvit/PixeneOS/releases/download/2026120600/cheetah-2026120600-rootless-92bd95f.zip.csig"
   }
 }
