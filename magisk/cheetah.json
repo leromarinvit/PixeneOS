@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/leromarinvit/PixeneOS/releases/download/2026121000/cheetah-2026121000-magisk-v31.1-92bd95f.zip",
-    "location_csig": "https://github.com/leromarinvit/PixeneOS/releases/download/2026121000/cheetah-2026121000-magisk-v31.1-92bd95f.zip.csig"
+    "location_ota": "https://github.com/leromarinvit/PixeneOS/releases/download/2026121000/cheetah-2026121000-magisk-v31.1-586fd51.zip",
+    "location_csig": "https://github.com/leromarinvit/PixeneOS/releases/download/2026121000/cheetah-2026121000-magisk-v31.1-586fd51.zip.csig"
   }
 }
